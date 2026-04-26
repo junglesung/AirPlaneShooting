@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <title>飛機射擊</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="home-screen" class="screen active" aria-label="首頁">
+        <button id="play-btn" type="button">Play</button>
+      </section>
+
+      <section id="game-screen" class="screen" aria-label="遊戲畫面">
+        <canvas id="game-canvas"></canvas>
+        <div id="hud">
+          <div>分數：<span id="score-value">0</span></div>
+          <div>星星：<span id="star-value">0</span></div>
+        </div>
+        <div id="result-overlay" class="hidden">
+          <div id="result-body" class="result-body" aria-live="polite"></div>
+          <p id="result-hint" class="hint hidden">點擊畫面返回首頁</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>

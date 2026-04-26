@@ -1,0 +1,136 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #02060f;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+#home-screen {
+  background-image: linear-gradient(rgba(1, 6, 18, 0.18), rgba(1, 6, 18, 0.58)), url("./assets/home-hero.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+#play-btn {
+  position: absolute;
+  left: 50%;
+  top: 66.66%;
+  transform: translate(-50%, -50%);
+  min-width: 180px;
+  padding: 0.75rem 2.1rem;
+  border: 2px solid #a8eaff;
+  border-radius: 999px;
+  background: rgba(7, 35, 72, 0.74);
+  color: #f1fbff;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+#play-btn:hover,
+#play-btn:focus-visible {
+  background: rgba(22, 59, 112, 0.9);
+  box-shadow: 0 0 22px rgba(122, 221, 255, 0.6);
+}
+
+#play-btn:active {
+  transform: translate(-50%, -50%) scale(0.97);
+}
+
+#game-screen {
+  background: #050f21;
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+#hud {
+  position: absolute;
+  right: 24px;
+  top: 16px;
+  text-align: right;
+  color: #fff8bf;
+  font-size: clamp(18px, 2.1vw, 34px);
+  line-height: 1.4;
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+#result-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 0.5rem;
+  text-align: center;
+  background: rgba(3, 10, 20, 0.72);
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.75);
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+#result-overlay.hidden {
+  display: none;
+}
+
+#result-overlay .result-body {
+  margin: 0;
+  font-size: clamp(22px, 3.2vw, 44px);
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: min(92vw, 36em);
+  justify-self: center;
+}
+
+#result-overlay .result-body::first-line {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 800;
+  color: #ffe78a;
+}
+
+#result-overlay .hint {
+  margin-top: 0.6rem;
+  color: #d4eefe;
+  font-size: clamp(16px, 1.6vw, 22px);
+}
+
+#result-overlay .hint.hidden {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04102e"/>
+      <stop offset="45%" stop-color="#0d2f72"/>
+      <stop offset="100%" stop-color="#102547"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#80deff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#80deff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#8be0ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="blurGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect y="460" width="1920" height="220" fill="url(#horizonGlow)" filter="url(#blurGlow)"/>
+  <ellipse cx="960" cy="520" rx="740" ry="78" fill="#8be0ff" opacity="0.28"/>
+
+  <g opacity="0.35">
+    <path d="M0 950 L960 540 L1920 950" stroke="#4ec7ff" stroke-width="2" fill="none"/>
+    <path d="M0 1020 L960 560 L1920 1020" stroke="#2d8fd8" stroke-width="2" fill="none"/>
+    <path d="M280 1080 L960 570 L1640 1080" stroke="#7ad8ff" stroke-width="1.5" fill="none"/>
+    <path d="M430 1080 L960 590 L1490 1080" stroke="#5caee5" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <g transform="translate(960 700) scale(1.4)">
+    <polygon points="0,-280 -26,-140 -85,20 -60,30 -18,-70 0,-35 18,-70 60,30 85,20 26,-140" fill="#9be6ff"/>
+    <polygon points="0,-240 -15,-130 0,-70 15,-130" fill="#d1f6ff"/>
+    <polygon points="-22,-120 -11,-145 0,-156 11,-145 22,-120 12,-88 0,-80 -12,-88" fill="#e8fdff"/>
+    <path d="M-10 -118 L-58 8 M10 -118 L58 8" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+    <polygon points="0,-276 -10,-243 0,-232 10,-243" fill="#ffffff"/>
+    <polygon points="0,8 -115,230 -65,230 0,112 65,230 115,230" fill="url(#trail)" opacity="0.9"/>
+  </g>
+
+  <g opacity="0.38" fill="#9be6ff">
+    <circle cx="210" cy="200" r="2.3"/>
+    <circle cx="350" cy="130" r="1.8"/>
+    <circle cx="520" cy="220" r="2.1"/>
+    <circle cx="740" cy="170" r="2.5"/>
+    <circle cx="1160" cy="180" r="2.2"/>
+    <circle cx="1450" cy="150" r="1.9"/>
+    <circle cx="1660" cy="220" r="2.2"/>
+    <circle cx="1800" cy="120" r="1.7"/>
+  </g>
+</svg>

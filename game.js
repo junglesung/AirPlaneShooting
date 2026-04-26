@@ -604,9 +604,11 @@ function destroyRegularEnemyAt(index) {
 function destroyGroundUnitAt(index) {
   const unit = state.groundUnits[index];
   state.groundUnits.splice(index, 1);
+  state.score += 1;
   spawnExplosion(unit.x, unit.y, "#ff8c8c");
   playExplosionSound();
   spawnStarAt(unit.x, unit.y);
+  updateHud();
 }
 
 function startBossDying() {
@@ -910,9 +912,11 @@ function updateGame(dt) {
         conveyor.tankHp -= 1;
         if (conveyor.tankHp <= 0) {
           conveyor.tankAlive = false;
+          state.score += 1;
           spawnExplosion(pos.x, pos.y, "#ff8c8c");
           playExplosionSound();
           spawnStarAt(pos.x, pos.y);
+          updateHud();
         }
         state.bullets.splice(i, 1);
         continue;
